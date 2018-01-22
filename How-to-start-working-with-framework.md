@@ -1,4 +1,5 @@
 ### [Linux Setup](https://code.adyax.com/amarkova/Adyax_testing_framework-by-Roman-Pobotin/wikis/linux-setup)
+(Specific installation for linux OS)
 
 
 ## Preconditions
