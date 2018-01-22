@@ -1,0 +1,30 @@
+## Preconditions
+There is present automation deploy of framework to **Linux OS**. Steps to use it:
+1. Download [linux_deploy.sh](https://code.adyax.com/amarkova/Adyax_testing_framework-by-Roman-Pobotin/blob/dev/installation/linux_deploy.sh) file from repository. (click on file and  `Save as`)
+1. Extract file to Desktop
+1. Run terminal on linux and go to Desktop `cd Desktop`
+1. Run `sh ./linux_deploy.sh`
+1.  Wait until finish
+
+## Pycharm settings
+1.  Open cloned project from PycharmProjects using PyCharm
+1. Go to File -> Settings (Ctrl+Alt+S) -> Project: [name] -> Project Interpreter
+![pycharmSettings.png](https://bitbucket.org/repo/AgrajXp/images/512563361-pycharmSettings.png)
+1.  Open Project Interpreter dropdown and click *Show All...*
+1.  Click on plus button (**+**), then *Add local*
+1.  Choose *Virtualenv Environment* at left panel
+1.  Choose *New environment* radio button
+1.  Choose *python 3+* in Base interpreter and submit form
+![pythonInter.png](https://bitbucket.org/repo/AgrajXp/images/3881724452-pythonInter.png)
+1.  Wait for creating virtual env and close *Project Interpreters* modal window
+1.  Apply settings windows and wait for loading
+1.  click OK to close it
+1.  Open requirements.txt file
+1.  At top of the page click *Install requirements* on notification message
+![requirementsInstall.png](https://bitbucket.org/repo/AgrajXp/images/3729051850-requirementsInstall.png)
+
+## Create Virtual environment with all needed packages
+1.  Run venv.sh
+
+## SUCCESS! 
+Now you can use framework.
