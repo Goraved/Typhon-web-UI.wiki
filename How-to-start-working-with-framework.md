@@ -17,11 +17,11 @@ There is present automation deploy of framework to **Linux OS**. Steps to use it
 * Install [Git](https://git-scm.com/downloads)
 * Install [Git bash](https://git-scm.com/download/win) (if OS is Windows)
 * Install [Brew](https://brew.sh/) (if OS is Mac)
-* Install [Allure](https://bitbucket.org/RomanPobotin/testframework/wiki/How%20to%20use%20allure%20reports)
+* Install [Allure](https://github.com/Goraved/testing_framework/wiki/How-to-use-allure-reports)
 
 ## Clone project
 *   Open terminal or bash if Windows and choose directory for project (`cd PyCharmProjects`; `mkdir automation_tests`; `cd automation_tests`)
-*   Clone project (paste to opened terminal `git clone https://RomanPobotin@bitbucket.org/RomanPobotin/testframework.git`)
+*   Clone project (paste to opened terminal `git clone https://github.com/Goraved/testing_framework.git`)
 *   Open project via PyCharm
 *   Sync latest changes from **dev** branch `git pull origin dev`
 *   Change current using branch to **dev**
@@ -29,7 +29,7 @@ There is present automation deploy of framework to **Linux OS**. Steps to use it
 ![changeBranch.png](https://bitbucket.org/repo/AgrajXp/images/531776633-changeBranch.png)
 
 ## Create virtual environment
-Run [venv.sh](https://bitbucket.org/RomanPobotin/testframework/src/eb7463c9df92eefbdfe1e04705d9748b672d164e/venv.sh?at=master&fileviewer=file-view-default) file
+Run [venv.sh](https://github.com/Goraved/testing_framework/blob/master/venv.sh) file
 
 ## Install all needed packages
 *   In PyCharm open terminal at the bottom and paste `pip3 install -r requirements`
