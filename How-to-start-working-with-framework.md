@@ -1,4 +1,4 @@
-### [Linux Setup](https://code.adyax.com/amarkova/Adyax_testing_framework-by-Roman-Pobotin/wikis/linux-setup) (Specific installation for linux OS)
+### [Linux Setup](https://github.com/Goraved/testing_framework/wiki/Linux-setup) (Specific installation for linux OS)
 
 
 
