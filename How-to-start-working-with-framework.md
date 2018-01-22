@@ -7,9 +7,9 @@
 ## Preconditions
 * Install [Python 3+](https://www.python.org/downloads/)
 * Install [PyCharm](https://www.jetbrains.com/pycharm/)
-* Install pip (open terminal and paste `python get-pip.py` )
+* Install pip (open terminal and paste `python get-pip.py` ) (For Mac)
 * Install [Java](https://www.java.com/en/download/help/download_options.xml)
-* Install [PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=54616) (if OS is Windows). Powershell should has version 3+. If you have Windows 7, you will meet a lot of troubles to install it. This [link](https://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx) extremely helped me with.
+* Install [PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=54616) (if OS is Windows < 10). Powershell should has version 3+. If you have Windows 7, you will meet a lot of troubles to install it. This [link](https://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx) extremely helped me with.
 * Install [Git](https://git-scm.com/downloads)
 * Install [Git bash](https://git-scm.com/download/win) (if OS is Windows)
 * Install [Brew](https://brew.sh/) (if OS is Mac)
