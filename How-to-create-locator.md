@@ -30,4 +30,4 @@ For finding locator better use **Chrome** browser
 # SUCESS!
 You have been created you first locator in this framework.
 
-Go to the **[How to create test method](https://bitbucket.org/RomanPobotin/testframework/wiki/How%20to%20create%20test%20method)** page to understand how to use your locators.
+Go to the **[How to create test method](https://github.com/Goraved/testing_framework/wiki/How-to-create-test-method)** page to understand how to use your locators.
