@@ -1,12 +1,5 @@
-# NEW!
-There is present automation deploy of framework to **Linux OS**. Steps to use it:
+### [Linux Setup](https://code.adyax.com/amarkova/Adyax_testing_framework-by-Roman-Pobotin/wikis/linux-setup)
 
-1. Download [linux_deploy.sh](https://github.com/Goraved/testing_framework/blob/master/installation/linux_deploy.sh) file from repository. (click on file and  `Save as`)
-1. Extract file to Desktop
-1. Run terminal on linux and go to Desktop `cd Desktop`
-1. Run `sh ./linux_deploy.sh`
-1. Wait until finish
-1. Open cloned project from PycharmProjects using PyCharm and continue setup from point **Create virtual environment**
 
 ## Preconditions
 * Install [Python 3+](https://www.python.org/downloads/)
