@@ -1,7 +1,7 @@
 # NEW!
 There is present automation deploy of framework to **Linux OS**. Steps to use it:
 
-1. Download [linux_deploy.sh](https://bitbucket.org/RomanPobotin/testframework/src/6c5fbfe30a9bcf7735a2293ff27e4d8d45193119/installation/linux_deploy.sh?at=master&fileviewer=file-view-default) file from repository. (click on file and  `Save as`)
+1. Download [linux_deploy.sh](https://github.com/Goraved/testing_framework/blob/master/installation/linux_deploy.sh) file from repository. (click on file and  `Save as`)
 1. Extract file to Desktop
 1. Run terminal on linux and go to Desktop `cd Desktop`
 1. Run `sh ./linux_deploy.sh`
