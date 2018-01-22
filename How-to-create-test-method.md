@@ -36,4 +36,4 @@ from framework.locators import *
 
 You have been created your first test method!
 
-Go to the **[How to create test scenario](https://code.adyax.com/SephoraONE/automated-tests/wikis/How-to-create-test)** page to understand how to use your test methods.
+Go to the **[How to create test scenario](https://github.com/Goraved/testing_framework/wiki/How-to-create-UI-test)** page to understand how to use your test methods.
