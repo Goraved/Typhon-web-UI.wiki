@@ -1,3 +1,5 @@
+<video src="https://www.youtube.com/watch?v=BxDiQhNO780" width="320" height="200" controls preload></video>
+
 ## Pre conditions:
 * Need to understand [how to create locators](https://bitbucket.org/RomanPobotin/testframework/wiki/How%20to%20create%20locator)
 * Need to understand [how to create test methods](https://bitbucket.org/RomanPobotin/testframework/wiki/How%20to%20create%20test%20method)
