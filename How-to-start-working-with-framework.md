@@ -3,6 +3,9 @@
 
 
 ***
+### Check Windows installation video
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/6GV5s4D0G_I/0.jpg)](https://www.youtube.com/watch?v=6GV5s4D0G_I)
+
 
 ## Preconditions
 * Install [Python 3+](https://www.python.org/downloads/)
