@@ -1,4 +1,5 @@
-<video src="https://www.youtube.com/watch?v=BxDiQhNO780" width="320" height="200" controls preload></video>
+### Check API test creation video
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/3mB8a3cOobU/0.jpg)](https://www.youtube.com/watch?v=3mB8a3cOobU)
 
 ## Pre conditions:
 * Need to understand [how to create locators](https://bitbucket.org/RomanPobotin/testframework/wiki/How%20to%20create%20locator)
