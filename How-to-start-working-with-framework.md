@@ -27,8 +27,6 @@
 
 ![changeBranch.png](https://bitbucket.org/repo/AgrajXp/images/531776633-changeBranch.png)
 
-## Create virtual environment
-Run [venv.sh](https://github.com/Goraved/testing_framework/blob/master/venv.sh) file
 
 ## Install all needed packages
 *   In PyCharm open terminal at the bottom and paste `pip3 install -r requirements`
