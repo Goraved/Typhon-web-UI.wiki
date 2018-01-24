@@ -1,3 +1,7 @@
+### Check API test creation video
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/J_dkV3r3Ox4/0.jpg)](https://www.youtube.com/watch?v=J_dkV3r3Ox4)
+
+
 ## Pre conditions ##
 * Fill MAIN_API_URL field in config.ini
 * Fill authorization fields in DICTIONARY
