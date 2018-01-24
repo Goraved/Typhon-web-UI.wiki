@@ -29,6 +29,12 @@ This is a Python framework for writing test automation scenarios using [page obj
 
 **[Hot to use Allure reports](https://github.com/Goraved/testing_framework/wiki/How-to-use-allure-reports)**
 
+**[Base UI methods](https://github.com/Goraved/testing_framework/wiki/Base-UI-methods)**
+
+**[Base API methods](https://github.com/Goraved/testing_framework/wiki/Base-API-methods)**
+
+**[Config file structure](https://github.com/Goraved/testing_framework/wiki/Config-file-structure)**
+
 ## Attention! If you have never been working with Python before, you should investigate the next links:
 
 **[SoloLearn](https://www.sololearn.com/Course/Python/)**
