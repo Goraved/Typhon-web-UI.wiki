@@ -1,4 +1,4 @@
-### Check API test creation video
+### Check UI test creation video
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/3mB8a3cOobU/0.jpg)](https://www.youtube.com/watch?v=3mB8a3cOobU)
 
 ## Pre conditions:
