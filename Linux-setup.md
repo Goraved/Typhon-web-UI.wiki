@@ -1,5 +1,5 @@
 ### Check installation video
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/p707gdbgniA/0.jpg)](https://www.youtube.com/watch?v=p707gdbgniA)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/p707gdbgniA/maxresdefault.jpg)](https://www.youtube.com/watch?v=p707gdbgniA)
 
 ## Preconditions
 There is present automation deploy of framework to **Linux OS**. Steps to use it:
