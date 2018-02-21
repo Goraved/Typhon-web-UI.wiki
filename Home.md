@@ -1,7 +1,7 @@
 # Welcome to the testing_framework wiki!
 
 ## Description
-This is a Python framework for writing test automation scenarios using [page object pattern](http://selenium-python.readthedocs.io/page-objects.html).
+**Typhon** - it's a Python framework for writing test automation scenarios using [page object pattern](http://selenium-python.readthedocs.io/page-objects.html).
 
 ## Can be tested using framework:
 1. UI - using Selenium WebDriver;
