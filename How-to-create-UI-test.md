@@ -30,7 +30,7 @@ from framework.pages.google_search_page import *
 ![testSuiteStructure.png](https://bitbucket.org/repo/AgrajXp/images/1241670180-testSuiteStructure.png)
 
 ## Setup test suite
-* Add setup method to setup webdriver to test suite
+* Add setup method to setup web driver to test suite
 
 ```
     @classmethod
