@@ -41,7 +41,7 @@
 
 **[DataCamp](https://www.datacamp.com/courses/intro-to-python-for-data-science)**
 
-> Next block (Selenium) needs only for deeper understand of how Selenium works 
+> Next block (Selenium) needs only for deeper understanding of how Selenium works 
 
 ### Selenium
 
