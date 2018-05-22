@@ -31,7 +31,7 @@
 1.  Open cloned project from PycharmProjects using PyCharm
 1. Go to File -> Settings (Ctrl+Alt+S) -> Project: [name] -> Project Interpreter
 ![pycharmSettings.png](https://bitbucket.org/repo/AgrajXp/images/2433984178-pycharmSettings.png)
-1.  Open Project Interpreter dropdown and click *Show All...*
+1.  Open Project Interpreter drop-down and click *Show All...*
 1.  Click on plus button (**+**), then *Add local*
 1.  Choose *Virtualenv Environment* at left panel
 1.  Choose *New environment* radio button
@@ -51,6 +51,6 @@ and then select **py.test** in *Default test runner* dropdown.
 ![defaultRunner.png](https://bitbucket.org/repo/AgrajXp/images/3346029530-defaultRunner.png)
 
 ## Test run
-*   Right click on **tests** directory and choose **Run 'PyTest in tests'** to run all the tests 
+*   Right-click on **tests** directory and choose **Run 'PyTest in tests'** to run all the tests 
 
 ![runTests.png](https://bitbucket.org/repo/AgrajXp/images/971242919-runTests.png)
