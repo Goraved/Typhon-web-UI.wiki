@@ -18,7 +18,7 @@ from framework.locators import *
 ![methodStructure.png](https://bitbucket.org/repo/AgrajXp/images/4279841096-methodStructure.png)
 
 ## Creating method
-* Add new method to check that search field present 
+* Add a new method to check that search field present 
 
 ```
     def search_field_present(self):
