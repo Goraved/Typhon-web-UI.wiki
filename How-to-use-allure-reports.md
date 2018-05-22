@@ -88,7 +88,7 @@ For run tests using Allure need to do next:
 * Find *execute_selenium_tests.cmd* file (if OS is Windows)
 * Right click on it and click *Run* (Run cmd is Windows)
 
-Executed file will run all the tests in **tests** folder and create allure report and generate it to browser.
+An executed file will run all the tests in **tests** folder and create allure report and generate it to the browser.
 
 
 ### Run exact test suite
