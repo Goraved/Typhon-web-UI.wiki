@@ -27,7 +27,7 @@
 
 **[How to create API test](https://github.com/Goraved/testing_framework/wiki/How-to-create-API-test)**
 
-**[Hot to use Allure reports](https://github.com/Goraved/testing_framework/wiki/How-to-use-allure-reports)**
+**[How to use Allure reports](https://github.com/Goraved/testing_framework/wiki/How-to-use-allure-reports)**
 
 **[Base UI methods](https://github.com/Goraved/testing_framework/wiki/Base-UI-methods)**
 
