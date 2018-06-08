@@ -2,13 +2,13 @@ For finding locator better use **Chrome** browser
 
 ## Steps:
 
-### Work in browser
+### Work in the browser
 * Go to web pages from where you want to get a locator ([Google](https://www.google.com) )
 * Find needed locator (search field for example) and right click on it and click "Inspect element" 
 
 ![inspectElement.png](https://bitbucket.org/repo/AgrajXp/images/3998909895-inspectElement.png)
 
-* Selected locator will be find automatically in DOM 
+* Selected locator will be found automatically in DOM 
 
 ![findElement.png](https://bitbucket.org/repo/AgrajXp/images/104966125-findElement.png)
 
