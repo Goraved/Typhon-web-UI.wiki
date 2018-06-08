@@ -1,4 +1,4 @@
-Test methods needs to execute all actions in your tests according to their pages.
+Test methods need to execute all actions in your tests according to their pages.
 
 # Steps:
 
