@@ -44,7 +44,7 @@ from framework.pages.google_search_page import *
 >  **AWARE!** setUpClass should be present in ALL test suites
 
 ## Creating tests
-* Add test to check search function
+* Add test to check the search function
 
 ```
     def testCheckSearch(self):
@@ -68,4 +68,4 @@ from framework.pages.google_search_page import *
 
 
 # SUCCESS!! 
-You have been created your first automation UI test using current framework!
+You have been created your first automation UI test using the current framework!
