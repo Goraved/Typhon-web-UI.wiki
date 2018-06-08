@@ -19,7 +19,7 @@
 * Install [Allure](https://github.com/Goraved/Typhon/wiki/How-to-use-allure-reports)
 
 ## Clone project
-*   Open terminal or bash if Windows and choose directory for project (`cd PyCharmProjects`; `mkdir automation_tests`; `cd automation_tests`)
+*   Open terminal or bash if Windows and choose the directory for the project (`cd PyCharmProjects`; `mkdir automation_tests`; `cd automation_tests`)
 *   Clone project (paste to opened terminal `git clone https://github.com/Goraved/Typhon.git`)
 *   Open project via PyCharm
 *   Sync latest changes from **dev** branch `git pull origin dev`
