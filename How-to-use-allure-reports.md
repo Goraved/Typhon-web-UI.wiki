@@ -2,13 +2,13 @@
 
 >  More information on official documentation [Allure](https://docs.qameta.io/allure/latest/)
 
->  AWARE! You may need to instal [JAVA](https://java.com/en/download/) application
+>  AWARE! You may need to install [JAVA](https://java.com/en/download/) application
 
 ## First, need to install ALLURE:
 
 * **Linux**
 
-For debian-based repositories a PPA is provided:
+For Debian-based repositories a PPA is provided:
 
 1. `sudo apt-add-repository ppa:qameta/allure`
 1. `sudo apt-get update `
@@ -21,7 +21,7 @@ For Mas OS, automated installation is available via [Homebrew](https://brew.sh/)
 `brew install allure`
 * **Windows**
 
-For Windows, Allure is available from the [Scoop](http://scoop.sh/) commandline-installer.
+For Windows, Allure is available from the [Scoop](http://scoop.sh/) command line-installer.
 
 To install Allure, download and install Scoop and then execute in the Powershell:
 
@@ -33,7 +33,7 @@ To install Allure, download and install Scoop and then execute in the Powershell
 ## Group test by features and stories
 It's possible to group your test suites by custom features and your test cases by stories (like in [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development))
 
-* To add test suite to custom **feature** you need to add `@pytest.allure.feature('[Feature_Name]')` before your TestClass
+* To add a test suite to custom **feature** you need to add `@pytest.allure.feature('[Feature_Name]')` before your TestClass
 
 ```
 @pytest.allure.feature('Google search')
@@ -64,9 +64,9 @@ def testCheckSearch(self):
 ```
 
 ## Test's steps
-Steps can be added to your test report to separate different methods and actions in report. For example separate *login* and *search* methods.
+Steps can be added to your test report to separate different methods and actions in the report. For example separate *login* and *search* methods.
 
-* To add custom **Step** to your test method you need to go to your page test methods and add `@pytest.allure.step('[step_name]')` before [test_method]
+* To add custom **Step** to the test method you need to go to your page test methods and add `@pytest.allure.step('[step_name]')` before [test_method]
 
 ## Links
 To add important link to your test, you need to use decorator @pytest.allure.link.
@@ -75,8 +75,8 @@ To add important link to your test, you need to use decorator @pytest.allure.lin
 *  name= is the name of a hyperlink in the report.
 
 ## Test cases
-To add link to the test case of your test, you need to use decorator @pytest.allure.testcase.
-`@pytest.allure.testcase('https://qa.adyax.com/index.php?/cases/view/312794', name=TEST_CASE)`
+To add a link to the test case of your test, you need to use decorator @pytest.allure.testcase.
+`@pytest.allure.testcase('https://test_case.com', name=TEST_CASE)`
 
 
 
@@ -88,7 +88,7 @@ For run tests using Allure need to do next:
 * Find *execute_selenium_tests.cmd* file (if OS is Windows)
 * Right click on it and click *Run* (Run cmd is Windows)
 
-An executed file will run all the tests in **tests** folder and create allure report and generate it to the browser.
+An executed file will run all the tests in **tests** folder and create allure report and generate it into the browser.
 
 
 ### Run exact test suite
@@ -105,7 +105,7 @@ To run tests from specific **feature** you need to add `py.test my_tests/ --allu
 `py.test ~/PycharmProjects/automated-tests/tests --allure_features=feature1`
 
 ## Attachments
-Screenshots already attaches to report when test fails. 
+Screenshots already attach to report when the test fails. 
 
 But if you want to add specific attachment to the report, you need to add `allure.attach('[file_name]', [file], type=AttachmentType.PNG)`
 
